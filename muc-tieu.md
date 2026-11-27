@@ -26,3 +26,13 @@
 - Không màn hình
 - Vitamin D, dưỡng ẩm toàn thân
 - Cho bú theo tín hiệu đói, no; không ép hết bình
+
+## Kế hoạch tăng tổng lượng sữa (từ 28/11)
+Bối cảnh: lúc 2 tháng con bú bình hoàn toàn 580–600 ml/ngày và tăng cân tốt. Từ 3 tháng chuyển sang kết hợp ti mẹ trực tiếp thì lượng bình giảm còn khoảng 430 ml, tốc độ tăng cân cũng giảm theo.
+Tham khảo: trẻ bú mẹ hoàn toàn 1–6 tháng bú trung bình khoảng 790 ml/ngày, dao động 480–1350 ml (Kent 2006).
+
+1. **Đo** con thực sự bú được bao nhiêu khi ti trực tiếp: cân trước và sau cữ ti, mặc nguyên quần áo và bỉm (1 g ≈ 1 ml). Cần cân chính xác 2–10 g.
+2. **Bình theo tín hiệu đói:** con uống hết 90 ml mà còn đòi thì cho thêm 20–30 ml. Cho bú bình theo nhịp (paced feeding).
+3. **Ti mẹ:** cho bú ở phòng yên tĩnh, tối; ép bầu ngực khi con bú chậm lại; đổi bên khi con bú hời hợt.
+4. **Kích sữa:** thêm 1 cữ hút ngay sau cữ ti 6h30. Dùng tay ép và massage ngực khi hút (hands-on pumping). Kiểm tra cỡ phễu hút.
+5. **Mốc kiểm tra:** cân tại nhà 10/12 (mục tiêu ≥ +250 g), 24/12. Nếu tăng < 300 g/tháng thì đi khám nhi.
