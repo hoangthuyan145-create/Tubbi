@@ -20,3 +20,10 @@
 - [ ] Trớ + chàm + phân nhầy + tăng cân chậm: có cần đánh giá dị ứng đạm sữa bò không?
 - [ ] Bổ sung sắt?
 - [ ] Chàm có làm thay đổi cách cho ăn dặm sớm trứng, đậu phộng không?
+
+## Đầu méo (bẹp một bên), phát hiện khoảng 21/11/2026
+- Một bên đầu bẹp, một bên nhô. Khi ngủ con hay quay về phía bên bẹp; mẹ chỉnh đầu nhiều thì con thức giấc.
+- Đã làm: cho bú đêm nghiêng về phía bên nhô; khi nằm sấp, dụ con nhìn về phía bên nhô. Chưa thấy cải thiện.
+- Kế hoạch: đổi tư thế đầu (đảo chiều nằm giữa các đêm), tăng thời gian nằm sấp và bế đứng, tự kiểm tra cổ (vẹo cổ). Chụp ảnh đỉnh đầu từ trên xuống mỗi 2 tuần.
+- **Không dùng gối chống bẹp đầu hay gối chặn khi ngủ** (cảnh báo của AAP và FDA về nguy cơ ngạt thở).
+- [ ] Hỏi bác sĩ nhi trong 2–4 tuần tới; đi sớm hơn nếu cổ quay hạn chế một bên, tai hai bên lệch, có gờ cứng trên đầu, hoặc thóp đóng sớm.
