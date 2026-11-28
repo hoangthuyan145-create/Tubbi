@@ -36,3 +36,45 @@ Tham khảo: trẻ bú mẹ hoàn toàn 1–6 tháng bú trung bình khoảng 79
 3. **Ti mẹ:** cho bú ở phòng yên tĩnh, tối; ép bầu ngực khi con bú chậm lại; đổi bên khi con bú hời hợt.
 4. **Kích sữa:** thêm 1 cữ hút ngay sau cữ ti 6h30. Dùng tay ép và massage ngực khi hút (hands-on pumping). Kiểm tra cỡ phễu hút.
 5. **Mốc kiểm tra:** cân tại nhà 10/12 (mục tiêu ≥ +250 g), 24/12. Nếu tăng < 300 g/tháng thì đi khám nhi.
+
+## Theo tuần tuổi
+Tubbi sinh thứ Sáu 24/7/2026, nên mỗi tuần tuổi bắt đầu vào **thứ Sáu**.
+
+### Tuần 19 (thứ Sáu 27/11 → thứ Năm 3/12)
+**Ăn và sữa**
+- [ ] Giữ đủ 5 cữ bình: 7h · 11h · 15h · 18h · 22h. **Không bỏ cữ 15h.**
+- [ ] Bình 90–100 ml. Con uống hết mà còn đòi thì thêm 20–30 ml.
+- [ ] Ti trực tiếp ở phòng yên tĩnh; ép nhẹ bầu ngực khi con mút chậm lại.
+- [ ] Từ 30/11: hút thêm 1 cữ ngay sau cữ ti sáng (6h30).
+- [ ] Nếu có cân chính xác 2–10 g: cân trước và sau 2–3 cữ ti để biết con bú được bao nhiêu ml.
+
+**Vận động**
+- [ ] Nằm sấp tổng 30–60 phút/ngày, chia 4–6 lần.
+- [ ] Đặt đồ chơi hơi xa tầm tay khi con nằm sấp để con vươn tới.
+- [ ] Tập lật sấp → ngửa: khi con đang nằm sấp, dùng đồ chơi dụ con nhìn qua một bên, mẹ đỡ nhẹ hông.
+- [ ] Nằm ngửa: đưa đồ chơi ở giữa người để con với bằng cả hai tay.
+
+**Ngôn ngữ và tình cảm**
+- [ ] Đối đáp ê a mỗi lần con thức.
+- [ ] Đọc sách 5–10 phút/ngày.
+- [ ] Chơi soi gương.
+- [ ] Không cho xem màn hình.
+
+**Da và sức khỏe**
+- [ ] Vitamin D 0,25 ml + BioGaia mỗi sáng.
+- [ ] Dưỡng ẩm toàn thân 1–2 lần/ngày.
+- [ ] Không bôi Blue Cap lên vùng da trắng, mỏng.
+- [ ] Chụp ảnh vùng trán và vùng da trắng để theo dõi.
+
+**Ngủ**
+- [ ] Ngủ ngửa, không quấn chũn, giường trống.
+- [ ] Thử đặt nệm riêng của con sát giường mẹ sau 22h.
+
+**Nhật ký:** mỗi tối nhắn: bình (ml) · số cữ ti · bỉm · phân · trớ · thời gian nằm sấp.
+**Tổng kết tuần:** thứ Năm 3/12.
+
+### Tuần 20 (thứ Sáu 4/12 → thứ Năm 10/12)
+- [ ] **Cân tại nhà 10/12**, mục tiêu ≥ 6,25 kg (+250 g so với 26/11).
+- [ ] Đánh giá lại kế hoạch tăng lượng sữa dựa trên số liệu tuần 19.
+- [ ] Bắt đầu cho bố hoặc bà cho bú bình 1 cữ/ngày.
+- [ ] Mẹ bắt đầu trữ sữa đông.
