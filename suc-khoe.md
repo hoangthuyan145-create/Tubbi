@@ -26,4 +26,5 @@
 - Đã làm: cho bú đêm nghiêng về phía bên nhô; khi nằm sấp, dụ con nhìn về phía bên nhô. Chưa thấy cải thiện.
 - Kế hoạch: đổi tư thế đầu (đảo chiều nằm giữa các đêm), tăng thời gian nằm sấp và bế đứng, tự kiểm tra cổ (vẹo cổ). Chụp ảnh đỉnh đầu từ trên xuống mỗi 2 tuần.
 - **Không dùng gối chống bẹp đầu hay gối chặn khi ngủ** (cảnh báo của AAP và FDA về nguy cơ ngạt thở).
+- 28/11: mẹ kiểm tra cổ, con quay linh hoạt cả hai bên, chưa thấy dấu hiệu vẹo cổ.
 - [ ] Hỏi bác sĩ nhi trong 2–4 tuần tới; đi sớm hơn nếu cổ quay hạn chế một bên, tai hai bên lệch, có gờ cứng trên đầu, hoặc thóp đóng sớm.
