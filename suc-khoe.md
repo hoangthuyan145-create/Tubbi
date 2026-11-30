@@ -30,3 +30,8 @@
 - 28/11: mẹ kiểm tra cổ, con quay linh hoạt cả hai bên, chưa thấy dấu hiệu vẹo cổ.
 - 28/11: mẹ xác nhận bẹp phía sau bên TRÁI, nhô bên phải (tính theo hướng của con). Khi ngủ con hay quay sang trái, nhìn vào tường, dù mẹ và đèn ở bên phải. Kế hoạch: đảo đầu nằm để tường ở bên PHẢI của con. Mặt cân đối, mắt ngang nhau, không thấy gờ trên đầu. Chưa đo được mức độ (cần bác sĩ đo).
 - [ ] Hỏi bác sĩ nhi trong 2–4 tuần tới; đi sớm hơn nếu cổ quay hạn chế một bên, tai hai bên lệch, có gờ cứng trên đầu, hoặc thóp đóng sớm.
+
+## Cứt trâu (viêm da tiết bã) trên da đầu
+- 30/11: có vài mảng, đã kéo dài một thời gian chưa hết.
+- Cách xử lý: bôi Dexeryl hoặc vaseline làm mềm vảy (vài giờ hoặc qua đêm) → chải nhẹ bằng bàn chải mềm → gội bằng dầu gội trẻ em. Làm 2–3 lần/tuần. Không cạy vảy. Không dùng dầu ô liu.
+- Đi khám nếu: lan rộng ra ngoài da đầu, đỏ rát, chảy dịch, ngứa nhiều; hoặc không đỡ sau 2–3 tuần (bác sĩ có thể kê dầu gội chống nấm).
