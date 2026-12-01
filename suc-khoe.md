@@ -13,6 +13,7 @@
 - Chàm/rôm đỏ. Đã dùng Blue Cap từ 2 tháng tuổi khi nổi.
 - 27/11: vài nốt ở bụng, ngực bị mỏng da, trắng da. Mẹ quyết định không khám da liễu, tự theo dõi và giảm dần Blue Cap.
 - 28/11: đã ngừng Blue Cap. Da nổi hạt đỏ li ti, có vẻ ngứa, con dụi mặt vào vai mẹ nhiều.
+- 1/12: hai má đỏ. Má phải có mảng đỏ với hạt li ti gần khóe miệng. Má trái có một mảng đỏ hình tròn nhỏ. Thêm vệt đỏ nhỏ cạnh mũi. Đang bôi Goongbe Pri-mmune 2 ngày (có hương liệu) → đổi sang Dexeryl, thoa vaseline mỏng quanh miệng trước khi bú. Theo dõi mảng tròn: nếu lan rộng thành vòng có viền rõ, bong vảy → khám (loại trừ nấm).
 - **Đi khám nếu:** vùng trắng, mỏng lan rộng hoặc lõm xuống; thấy rạn da hoặc mạch máu li ti; da chảy dịch, đóng vảy vàng, mụn mủ; con sốt; chàm không đỡ dù đã dưỡng ẩm đều.
 - Từ 27/11: không bôi Blue Cap lên vùng da mỏng, trắng. Dưỡng ẩm toàn thân hằng ngày.
 
