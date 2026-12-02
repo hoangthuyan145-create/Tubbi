@@ -78,3 +78,9 @@ Tubbi sinh thứ Sáu 24/7/2026, nên mỗi tuần tuổi bắt đầu vào **th
 - [ ] Đánh giá lại kế hoạch tăng lượng sữa dựa trên số liệu tuần 19.
 - [ ] Bắt đầu cho bố hoặc bà cho bú bình 1 cữ/ngày.
 - [ ] Mẹ bắt đầu trữ sữa đông.
+
+## Tháng thứ 5 (24/11 → 24/12/2026): những gì có thể chờ đợi
+**Ăn:** vẫn chỉ sữa. Hay mải nhìn xung quanh khi bú. Chảy dãi nhiều hơn. Mục tiêu khoảng +500 g, +2 cm. Bắt đầu để ý dấu hiệu sẵn sàng ăn dặm (thường quanh 6 tháng).
+**Chơi:** lật hai chiều; chống thẳng tay; với lấy, cầm đồ chơi và đưa lên miệng; chuyển đồ chơi giữa hai tay; nắm chân; cười thành tiếng, ré lên, thổi bong bóng; thích soi gương.
+**Ngủ:** tổng 12–16 giờ/ngày (AASM); thường 3 giấc ngày; thức giấc đêm và bú đêm vẫn bình thường.
+**Báo bác sĩ nếu đến 6 tháng:** không với lấy đồ vật; không phản ứng với âm thanh; không phát ra nguyên âm; không cười thành tiếng hay ré lên; người quá cứng hoặc quá mềm; hoặc mất đi kỹ năng đã có.
