@@ -10,7 +10,8 @@
 - Đi khám ngay nếu: nôn vọt, nôn xanh hoặc có máu, phân có máu, bỏ bú, sụt cân.
 
 ## Da
-- Chàm/rôm đỏ. Đã dùng Blue Cap từ 2 tháng tuổi khi nổi.
+- Chàm/rôm đỏ. Đã dùng Blue Cap từ 2 tháng tuổi khi nổi, đã ngừng.
+- Kiểm nghiệm VNTEST (1/2026, mẫu do nhà phân phối CMI gửi, kem 50 g và bọt 100 ml): âm tính với 10 corticoid. **Không có clobetasol propionate** trong danh sách chỉ tiêu.
 - 27/11: vài nốt ở bụng, ngực bị mỏng da, trắng da. Mẹ quyết định không khám da liễu, tự theo dõi và giảm dần Blue Cap.
 - 28/11: đã ngừng Blue Cap. Da nổi hạt đỏ li ti, có vẻ ngứa, con dụi mặt vào vai mẹ nhiều.
 - 1/12: hai má đỏ. Má phải có mảng đỏ với hạt li ti gần khóe miệng. Má trái có một mảng đỏ hình tròn nhỏ. Thêm vệt đỏ nhỏ cạnh mũi. Đang bôi Goongbe Pri-mmune 2 ngày (có hương liệu) → đổi sang Dexeryl, thoa vaseline mỏng quanh miệng trước khi bú. Theo dõi mảng tròn: nếu lan rộng thành vòng có viền rõ, bong vảy → khám (loại trừ nấm).
