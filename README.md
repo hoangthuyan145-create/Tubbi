@@ -11,6 +11,7 @@
 | [muc-tieu.md](muc-tieu.md) | Mục tiêu tháng / tuần / ngày |
 | [suc-khoe.md](suc-khoe.md) | Vi chất, da, tiêu hóa, việc cần hỏi bác sĩ |
 | [giac-ngu.md](giac-ngu.md) | Kế hoạch tập tự ngủ |
+| [cot-moc.md](cot-moc.md) | Sổ cột mốc (mẹ điền ngày) |
 | [nhat-ky/](nhat-ky/) | Nhật ký hằng ngày theo tháng |
 
 Nguồn: Chuẩn tăng trưởng WHO 2006 · Mốc phát triển CDC/AAP 2022 · AASM 2016 · Hướng dẫn vận động WHO 2019 · AAP (dinh dưỡng, giấc ngủ an toàn 2022).
