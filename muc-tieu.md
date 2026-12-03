@@ -40,7 +40,7 @@ Tham khảo: trẻ bú mẹ hoàn toàn 1–6 tháng bú trung bình khoảng 79
 ## Theo tuần tuổi
 Tubbi sinh thứ Sáu 24/7/2026, nên mỗi tuần tuổi bắt đầu vào **thứ Sáu**. "Tuần 19" là tuần thứ 19 kể từ khi sinh, tức từ **18W0D đến 18W6D**.
 
-### Tuần 19 (thứ Sáu 27/11 → thứ Năm 3/12)
+### Tuần 19 (thứ Sáu 27/11 → thứ Năm 3/12) · 18W0D → 18W6D
 **Ăn và sữa**
 - [ ] Giữ đủ 5 cữ bình: 7h · 11h · 15h · 18h · 22h. **Không bỏ cữ 15h.**
 - [ ] Bình 90–100 ml. Con uống hết mà còn đòi thì thêm 20–30 ml.
@@ -73,7 +73,7 @@ Tubbi sinh thứ Sáu 24/7/2026, nên mỗi tuần tuổi bắt đầu vào **th
 **Nhật ký:** mỗi tối nhắn: bình (ml) · số cữ ti · bỉm · phân · trớ · thời gian nằm sấp.
 **Tổng kết tuần:** thứ Năm 3/12.
 
-### Tuần 20 (thứ Sáu 4/12 → thứ Năm 10/12)
+### Tuần 20 (thứ Sáu 4/12 → thứ Năm 10/12) · 19W0D → 19W6D
 - [ ] **Cân tại nhà 10/12**, mục tiêu ≥ 6,25 kg (+250 g so với 26/11).
 - [ ] Đánh giá lại kế hoạch tăng lượng sữa dựa trên số liệu tuần 19.
 - [ ] Bắt đầu cho bố hoặc bà cho bú bình 1 cữ/ngày.
