@@ -38,7 +38,7 @@ Tham khảo: trẻ bú mẹ hoàn toàn 1–6 tháng bú trung bình khoảng 79
 5. **Mốc kiểm tra:** cân tại nhà 10/12 (mục tiêu ≥ +250 g), 24/12. Nếu tăng < 300 g/tháng thì đi khám nhi.
 
 ## Theo tuần tuổi
-Tubbi sinh thứ Sáu 24/7/2026, nên mỗi tuần tuổi bắt đầu vào **thứ Sáu**.
+Tubbi sinh thứ Sáu 24/7/2026, nên mỗi tuần tuổi bắt đầu vào **thứ Sáu**. "Tuần 19" là tuần thứ 19 kể từ khi sinh, tức từ **18W0D đến 18W6D**.
 
 ### Tuần 19 (thứ Sáu 27/11 → thứ Năm 3/12)
 **Ăn và sữa**
