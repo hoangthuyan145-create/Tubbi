@@ -74,7 +74,7 @@ Tubbi sinh thứ Sáu 24/7/2026, nên mỗi tuần tuổi bắt đầu vào **th
 **Tổng kết tuần:** thứ Năm 3/12.
 
 ### Tuần 20 (thứ Sáu 4/12 → thứ Năm 10/12) · 19W0D → 19W6D
-- [ ] **Cân tại nhà 10/12**, mục tiêu ≥ 6,25 kg (+250 g so với 26/11).
+- [x] **Cân 10/12**, mục tiêu ≥ 6,25 kg → **đạt 6,3 kg** (cân tại VNVC). Dài 63,2 cm.
 - [ ] Đánh giá lại kế hoạch tăng lượng sữa dựa trên số liệu tuần 19.
 - [ ] Bắt đầu cho bố hoặc bà cho bú bình 1 cữ/ngày.
 - [ ] Mẹ bắt đầu trữ sữa đông.
